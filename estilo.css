@@ -1,0 +1,77 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    font-family: Ms Trebuchet;
+}
+a{
+    text-decoration: none; color: #000;
+}
+
+#all{
+    width: auto;
+    height: 80px;
+    line-height: 80px;
+    background-color: #00BFFF;
+    border: 1px dashed #00BFFF;
+    margin: 0px auto;
+}
+
+ul.menu{
+    text-align: center;
+}
+
+ul.menu li{
+    display: inline-block;
+    margin: 0 5px;
+}
+
+ul.menu li a{
+    background-color: #ffffff;
+    border-radius: 6px;
+    padding: 6px 10px;
+    color: #000000;
+}
+
+ul.menu li a:hover{
+    background-color:#cfcfcf;
+    transition: background-color 0.2s ease-in;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    justify-content: center;
+}
+
+hr{
+    margin: 0px auto;
+    border: none;
+    height: 2px;
+    background-color: #00BFFF;
+    width: 90%;
+    opacity: 50%;
+}
+
+h1{
+    margin: 20px 0px;
+}
+
+h5{
+    margin: 20px 0px;
+}
+
+.content{ 
+    font-size: 20px;
+    margin: 250px;
+}
+
+form{
+    margin: 90px;
+}
+
+textarea{
+    resize: none;
+}
